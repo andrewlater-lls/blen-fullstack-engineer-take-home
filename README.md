@@ -6,10 +6,10 @@
 
 | Field | Your answer |
 |-------|-------------|
-| **Name** | <!-- Your full name --> |
-| **Email** | <!-- Your email address --> |
-| **GitHub** | <!-- Your GitHub username --> |
-| **Date submitted** | <!-- e.g. 2026-03-24 --> |
+| **Name** | Andrew Later |
+| **Email** | alater86@gmail.com |
+| **GitHub** | andrewlater-lls |
+| **Date submitted** | 2026-04-01 |
 
 ---
 
