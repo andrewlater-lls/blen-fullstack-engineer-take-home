@@ -15,7 +15,7 @@
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { ThemeToggle } from "@/components/theme-toggle";
+import { ModeToggle } from "@/components/theme-toggle";
 import { Project, Task, TaskPriority, TaskStatus } from "@/lib/schema";
 import { PaginatedResponse } from "@/lib/types";
 import Link from "next/link";
@@ -67,7 +67,7 @@ export default async function ProjectPage({ params }: { params: Promise<{ id: st
             <Link href="/">Back</Link>
           </Button>
         </div>
-        <ThemeToggle />
+        <ModeToggle />
       </div>
 
       <section className="mb-8">

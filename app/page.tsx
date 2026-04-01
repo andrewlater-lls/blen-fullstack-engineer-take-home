@@ -43,7 +43,7 @@ import {
 
 import { Button } from "@/components/ui/button";
 import { Checkbox } from "@/components/ui/checkbox";
-import { ThemeToggle } from "@/components/theme-toggle";
+import { ModeToggle } from "@/components/theme-toggle";
 import { NewProject, Project } from "@/lib/schema";
 import Link from "next/link";
 import { useState, useEffect } from "react";
@@ -228,7 +228,7 @@ export default function HomePage() {
       <div className="mb-8 flex items-center justify-between">
         <h1 className="text-3xl font-bold">Projects</h1>
         <div className="flex items-center gap-2">
-          <ThemeToggle />
+          <ModeToggle />
           <Dialog open={dialogOpen} onOpenChange={setDialogOpen}>
             <DialogTrigger>
               <Button>Create Project</Button>

@@ -510,7 +510,7 @@ export default function ProjectTasksSection({
         <DialogContent>
           <DialogHeader>
             <DialogTitle>Edit Task</DialogTitle>
-            <DialogDescription>Update this task's details.</DialogDescription>
+            <DialogDescription>Update this task&apos;s details.</DialogDescription>
           </DialogHeader>
             <TaskForm
               form={form}
